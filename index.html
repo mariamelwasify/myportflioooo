@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Mariam Elwasify — Computer Science Student | Full Stack Web Developer | Web Designer"/>
+  <title>Mariam Elwasify — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M7 11V3M3 7l4-4 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</button>
+
+<nav class="nav" id="navbar">
+  <div class="nav-logo">Mariam <em>Elwasify</em></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-social">
+      <a href="https://www.linkedin.com/in/mariam-elwasify-8a0533370" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/mariamelwasify" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://wa.me/201023553452" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+    <div class="hamburger" id="ham"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mob">
+  <div class="mob-section-label">Navigation</div>
+  <a href="#home"         onclick="closeMob()">Home</a>
+  <a href="#about"        onclick="closeMob()">About</a>
+  <a href="#education"    onclick="closeMob()">Education</a>
+  <a href="#skills"       onclick="closeMob()">Skills</a>
+  <a href="#experience"   onclick="closeMob()">Experience</a>
+  <a href="#services"     onclick="closeMob()">Services</a>
+  <a href="#projects"     onclick="closeMob()">Projects</a>
+  <a href="#achievements" onclick="closeMob()">Achievements</a>
+  <a href="#contact"      onclick="closeMob()">Contact</a>
+  <div class="mob-socials">
+    <a href="https://www.linkedin.com/in/mariam-elwasify-8a0533370" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+    <a href="https://github.com/mariamelwasify" target="_blank"><i class="fa-brands fa-github"></i></a>
+    <a href="https://wa.me/201023553452" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-tag">Computer Science Student | Full Stack Web Developer | Web Designer</div>
+    <h1 class="hero-name">
+      <span class="line">Mariam</span>
+      <em class="line">Elwasify</em>
+    </h1>
+    <p class="hero-desc">
+      Passionate about designing and building responsive, user-friendly web applications.
+    </p>
+    <div class="hero-cta-wrap">
+      <a href="#contact" class="btn-primary">
+        Let's connect
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a href="#projects" class="btn-outline">View work</a>
+      <a href="cv.pdf" download class="btn-cv"><i class="fa-solid fa-download"></i> Download CV</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-val">B.Sc.</div>
+        <div class="stat-lbl">Computer Science</div>
+      </div>
+      <div>
+        <div class="stat-val">5+</div>
+        <div class="stat-lbl">Certifications</div>
+      </div>
+      <div>
+        <div class="stat-val">5</div>
+        <div class="stat-lbl">Projects</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="photo-wrap">
+      <img src="me.png" alt="Mariam Elwasify">
+      <div class="photo-badge">Open to<br>opportunities</div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-light" id="about">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Who I Am</div>
+    <h2 class="s-title">About <em>Me</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-card fade-up">
+      <div class="about-num">01</div>
+      <p>I'm <strong>Mariam Elwasify</strong>, a Full Stack Web Developer and Computer Science student, passionate about building modern, responsive, and user-friendly web applications.</p>
+    </div>
+    <div class="about-card fade-up" style="transition-delay:.08s">
+      <div class="about-num">02</div>
+      <p>I specialize in <strong>frontend development (HTML, CSS, JavaScript, Bootstrap)</strong> and <strong>backend development (Django)</strong>, creating clean, scalable, and efficient solutions.</p>
+    </div>
+    <div class="about-card fade-up" style="transition-delay:.16s">
+      <div class="about-num">03</div>
+      <p>I enjoy solving complex programming challenges and participating in competitions like <strong>ICPC</strong>, which enhance my problem-solving and logical thinking skills.</p>
+    </div>
+    <div class="about-card fade-up" style="transition-delay:.24s">
+      <div class="about-num">04</div>
+      <p>With experience in <strong>databases, SQL, Excel, and Power BI</strong>, I aim to deliver applications that solve real-world problems efficiently while continuously learning new technologies.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-dark" id="education">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Academic Background</div>
+    <h2 class="s-title">Education &amp; <em>Training</em></h2>
+  </div>
+  <div class="edu-grid">
+    <div class="edu-card fade-up">
+      <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="edu-body">
+        <div class="edu-label">Degree</div>
+        <div class="edu-title">B.Sc. in Computer Science</div>
+        <div class="edu-place">Arab Open University</div>
+      </div>
+    </div>
+    <div class="edu-card fade-up" style="transition-delay:.1s">
+      <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
+      <div class="edu-body">
+        <div class="edu-label">Certifications — 2025</div>
+        <div class="edu-title">Full Stack Web Development using Python</div>
+        <div class="edu-place">Information Technology Institute (ITI)</div>
+        <div class="edu-title">Freelance Training Program</div>
+        <div class="edu-place">Information Technology Industry Development Agency (ITIDA)</div>
+        <div class="edu-title">Advanced Data Analytics</div>
+        <div class="edu-place">National Telecommunication Institute (NTI)</div>
+        <div class="edu-title">Generative AI &amp; LLM Applications</div>
+        <div class="edu-place">NVIDIA</div>
+        <div class="edu-title">Generative AI</div>
+        <div class="edu-place">Information Technology Institute (ITI)</div>
+      </div>
+    </div>
+    <div class="edu-card fade-up" style="transition-delay:.2s">
+      <div class="edu-icon"><i class="fa-solid fa-award"></i></div>
+      <div class="edu-body">
+        <div class="edu-label">Expected</div>
+        <div class="edu-title">Graduation</div>
+        <div class="edu-place">2027</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-light" id="skills">
+  <div class="section-header fade-up">
+    <div class="eyebrow">What I Know</div>
+    <h2 class="s-title">Skills &amp; <em>Tools</em></h2>
+  </div>
+
+  <div class="skills-cats fade-up" style="margin-bottom:2rem">
+    <div class="skill-cat">
+      <div class="skill-cat-label">Frontend</div>
+      <div class="skill-cat-tags">
+        <span class="work-tag">HTML5</span>
+        <span class="work-tag">CSS3</span>
+        <span class="work-tag">JavaScript</span>
+        <span class="work-tag">Bootstrap</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-label">Backend</div>
+      <div class="skill-cat-tags">
+        <span class="work-tag">Python</span>
+        <span class="work-tag">Django</span>
+        <span class="work-tag">REST APIs</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-label">Databases</div>
+      <div class="skill-cat-tags">
+        <span class="work-tag">MySQL</span>
+        <span class="work-tag">SQL</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-label">Programming Languages</div>
+      <div class="skill-cat-tags">
+        <span class="work-tag">C++ (ICPC)</span>
+        <span class="work-tag">Python</span>
+        <span class="work-tag">JavaScript</span>
+        <span class="work-tag">Java</span>
+        <span class="work-tag">C#</span>
+        <span class="work-tag">Shell Script</span>
+      </div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-label">Soft Skills</div>
+      <div class="skill-cat-tags">
+        <span class="work-tag">Communication</span>
+        <span class="work-tag">Problem Solving</span>
+        <span class="work-tag">Time Management</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="skills-bars fade-up" style="margin-bottom:3.5rem">
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">HTML5 / CSS3</span><span class="skill-bar-pct">90%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">JavaScript</span><span class="skill-bar-pct">80%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="80"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">Python / Django</span><span class="skill-bar-pct">85%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">REST APIs</span><span class="skill-bar-pct">78%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="78"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">SQL / MySQL</span><span class="skill-bar-pct">75%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="75"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">Bootstrap</span><span class="skill-bar-pct">88%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">C++</span><span class="skill-bar-pct">72%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="72"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span class="skill-bar-name">Power BI / Excel</span><span class="skill-bar-pct">70%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-w="70"></div></div>
+    </div>
+  </div>
+
+  <div class="section-header fade-up" style="margin-bottom:1.5rem">
+    <div class="eyebrow">Tools</div>
+  </div>
+  <div class="tools-cloud fade-up">
+    <span class="tool-chip"><i class="fa-brands fa-git-alt"></i> Git</span>
+    <span class="tool-chip"><i class="fa-brands fa-github"></i> GitHub</span>
+    <span class="tool-chip"><i class="fa-solid fa-code"></i> VS Code</span>
+    <span class="tool-chip"><i class="fa-brands fa-python"></i> Python</span>
+    <span class="tool-chip"><i class="fa-brands fa-html5"></i> HTML5</span>
+    <span class="tool-chip"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+    <span class="tool-chip"><i class="fa-brands fa-js"></i> JavaScript</span>
+    <span class="tool-chip"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+    <span class="tool-chip"><i class="fa-solid fa-database"></i> MySQL</span>
+    <span class="tool-chip"><i class="fa-solid fa-chart-bar"></i> Power BI</span>
+    <span class="tool-chip"><i class="fa-solid fa-file-excel"></i> Excel</span>
+    <span class="tool-chip"><i class="fa-solid fa-robot"></i> Generative AI</span>
+    <span class="tool-chip"><i class="fa-solid fa-terminal"></i> Shell Script</span>
+    <span class="tool-chip"><i class="fa-solid fa-server"></i> REST APIs</span>
+    <span class="tool-chip"><i class="fa-solid fa-trophy"></i> ICPC</span>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-dark" id="experience">
+  <div class="section-header fade-up">
+    <div class="eyebrow">My Journey</div>
+    <h2 class="s-title">Work <em>Experience</em></h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-item fade-up">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-date">8 / 7 / 2025</div>
+        <div class="tl-title">Full Stack using Django</div>
+        <div class="tl-place">Information Technology Institute (ITI)</div>
+        <p class="tl-desc">Developed responsive web applications using <strong>HTML, CSS, JavaScript, Bootstrap, and Django</strong>.</p>
+      </div>
+    </div>
+    <div class="tl-item fade-up" style="transition-delay:.1s">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-date">10 / 8 / 2025</div>
+        <div class="tl-title">Freelance Training Program</div>
+        <div class="tl-place">Information Technology Industry Development Agency (ITIDA)</div>
+        <p class="tl-desc">Learned advanced web development techniques. Built projects that strengthened problem-solving and programming skills.</p>
+      </div>
+    </div>
+    <div class="tl-item fade-up" style="transition-delay:.2s">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-date">15 / 9 / 2025</div>
+        <div class="tl-title">Advanced Data Analytics</div>
+        <div class="tl-place">National Telecommunication Institute (NTI)</div>
+        <p class="tl-desc">Learned advanced techniques in <strong>data analysis, visualization, and reporting</strong>. Gained hands-on experience with <strong>Excel, SQL, and Power BI</strong> to extract insights from data.</p>
+      </div>
+    </div>
+    <div class="tl-item fade-up" style="transition-delay:.3s">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-date">2025</div>
+        <div class="tl-title">Generative AI &amp; LLM Applications</div>
+        <div class="tl-place">NVIDIA — Information Technology Institute (ITI)</div>
+        <p class="tl-desc">Training on Generative AI and Large Language Model applications at <strong>ITI</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-light" id="services">
+  <div class="section-header fade-up">
+    <div class="eyebrow">What I Offer</div>
+    <h2 class="s-title">Offered <em>Services</em></h2>
+  </div>
+  <div class="services-grid">
+    <div class="srv-card fade-up">
+      <div class="srv-icon"><i class="fa-solid fa-code"></i></div>
+      <div class="srv-title">Web Development</div>
+      <p class="srv-desc">Build modern and responsive websites using <strong>HTML, CSS, JavaScript, Bootstrap</strong>.</p>
+    </div>
+    <div class="srv-card fade-up" style="transition-delay:.08s">
+      <div class="srv-icon"><i class="fa-solid fa-desktop"></i></div>
+      <div class="srv-title">Frontend Development &amp; Design</div>
+      <p class="srv-desc">Create interactive and user-friendly interfaces with clean, modern aesthetics.</p>
+    </div>
+    <div class="srv-card fade-up" style="transition-delay:.16s">
+      <div class="srv-icon"><i class="fa-solid fa-microchip"></i></div>
+      <div class="srv-title">Backend Development</div>
+      <p class="srv-desc">Develop server-side logic and <strong>REST APIs</strong> with <strong>Python &amp; Django</strong>.</p>
+    </div>
+    <div class="srv-card fade-up" style="transition-delay:.24s">
+      <div class="srv-icon"><i class="fa-solid fa-chart-bar"></i></div>
+      <div class="srv-title">Data Analytics</div>
+      <p class="srv-desc">Analyze data and generate insights using <strong>SQL, Excel, Power BI</strong>. Dashboards &amp; custom charts.</p>
+    </div>
+    <div class="srv-card fade-up" style="transition-delay:.32s">
+      <div class="srv-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+      <div class="srv-title">Problem Solving</div>
+      <p class="srv-desc">Solve real-world programming problems efficiently with clean, optimized code.</p>
+    </div>
+    <div class="srv-card fade-up" style="transition-delay:.40s">
+      <div class="srv-icon"><i class="fa-solid fa-bug"></i></div>
+      <div class="srv-title">Competitive Programming</div>
+      <p class="srv-desc">Participate in contests like <strong>ICPC</strong> to enhance coding and analytical skills.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-soft" id="projects">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Portfolio</div>
+    <h2 class="s-title">My <em>Projects</em></h2>
+    <p class="s-lead">From concept and wireframes all the way to a polished, production-ready product.</p>
+  </div>
+  <div class="work-grid">
+
+    <div class="work-card fade-up">
+      <img src="p3.png" alt="Pink Beauty" class="work-img">
+      <div class="work-body">
+        <div class="work-num">Project 01</div>
+        <h4 class="work-title">E-Commerce Makeup — Pink Beauty</h4>
+        <div class="work-tags">
+          <span class="work-tag">HTML</span>
+          <span class="work-tag">CSS</span>
+          <span class="work-tag">JavaScript</span>
+          <span class="work-tag">Bootstrap</span>
+        </div>
+        <p class="work-text">A responsive e-commerce website for makeup products where users can explore categories — Face, Eyes, and Lips — and view product details such as images, prices, and descriptions. Features a clean pink-themed shopping interface with a cart and login system.</p>
+        <a href="#" class="work-link">Know more</a>
+      </div>
+    </div>
+
+    <div class="work-card fade-up" style="transition-delay:.1s">
+      <img src="p2.png" alt="Coffee Shop" class="work-img">
+      <div class="work-body">
+        <div class="work-num">Project 02</div>
+        <h4 class="work-title">Koppee — Coffee Shop Website</h4>
+        <div class="work-tags">
+          <span class="work-tag">HTML</span>
+          <span class="work-tag">CSS</span>
+          <span class="work-tag">JavaScript</span>
+          <span class="work-tag">Bootstrap</span>
+        </div>
+        <p class="work-text">A modern coffee shop website for "Koppee" serving since 1950. Features a hero slider, Our Story and Our Vision sections, a Fresh & Organic Beans product showcase, and a fully responsive layout with warm earthy tones across all devices.</p>
+        <a href="#" class="work-link">Know more</a>
+      </div>
+    </div>
+
+    <div class="work-card fade-up" style="transition-delay:.2s">
+      <img src="p5.png" alt="Property Website" class="work-img">
+      <div class="work-body">
+        <div class="work-num">Project 03</div>
+        <h4 class="work-title">Property — Real Estate Website</h4>
+        <div class="work-tags">
+          <span class="work-tag">HTML</span>
+          <span class="work-tag">CSS</span>
+          <span class="work-tag">JavaScript</span>
+          <span class="work-tag">Bootstrap</span>
+        </div>
+        <p class="work-text">A full real estate website featuring a properties carousel with Prev / Next navigation, property cards showing price, location, beds and baths, and a services section covering Our Properties, Property for Sale, Real Estate Agent, and House for Sale.</p>
+        <a href="#" class="work-link">Know more</a>
+      </div>
+    </div>
+
+    <div class="work-card fade-up" style="transition-delay:.3s">
+      <img src="p1.png" alt="Modern CSS Website" class="work-img">
+      <div class="work-body">
+        <div class="work-num">Project 04</div>
+        <h4 class="work-title">Modern — CSS Showcase Website</h4>
+        <div class="work-tags">
+          <span class="work-tag">HTML</span>
+          <span class="work-tag">CSS</span>
+          <span class="work-tag">JavaScript</span>
+          <span class="work-tag">Responsive</span>
+        </div>
+        <p class="work-text">A modern multi-section website built to showcase advanced CSS techniques. Includes an animated hero, Advanced Features section with Visual Design, Customization, Responsive Layouts and Performance cards, a Work Gallery, and live stats — 10K+ clients, 500+ projects, 95% retention, 24/7 support.</p>
+        <a href="#" class="work-link">Know more</a>
+      </div>
+    </div>
+
+    <div class="work-card fade-up" style="transition-delay:.4s">
+  <img src="p6.png" alt="Full Stack Web Application" class="work-img">
+  <div class="work-body">
+    <div class="work-num">Project 05</div>
+    <h4 class="work-title">Full Stack Web Application</h4>
+    <div class="work-tags">
+      <span class="work-tag">HTML</span>
+      <span class="work-tag">CSS</span>
+      <span class="work-tag">JavaScript</span>
+      <span class="work-tag">Python</span>
+      <span class="work-tag">Django</span>
+      <span class="work-tag">REST API</span>
+    </div>
+    <p class="work-text">A full stack web application with user authentication, database integration, and a REST API backend built with <strong>Django</strong>. Features a clean, responsive frontend using <strong>HTML, CSS, and Bootstrap</strong> with dynamic data rendering.</p>
+    <a href="#" class="work-link">Know more</a>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-dark" id="achievements">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Milestones</div>
+    <h2 class="s-title">Achieve<em>ments</em></h2>
+  </div>
+  <div class="ach-grid">
+    <div class="ach-card ach-blue fade-up">
+      <div class="ach-title">ICPC Participation</div>
+      <p class="ach-desc">Competed in the <strong>International Collegiate Programming Contest</strong>, enhancing problem-solving and algorithm skills.</p>
+    </div>
+    <div class="ach-card ach-green fade-up" style="transition-delay:.1s">
+      <div class="ach-title">Full Stack Web Development Certification — ITI</div>
+      <p class="ach-desc">Completed a hands-on program covering <strong>frontend, backend, and database development</strong>.</p>
+    </div>
+    <div class="ach-card ach-green fade-up" style="transition-delay:.2s">
+      <div class="ach-title">Advanced Data Analytics Certification — NTI</div>
+      <p class="ach-desc">Completed intensive training in <strong>data analysis, visualization, and reporting</strong>.</p>
+    </div>
+    <div class="ach-card ach-orange fade-up" style="transition-delay:.3s">
+      <div class="ach-title">Generative AI — ITI / NVIDIA</div>
+      <p class="ach-desc">Completed training in <strong>Generative AI &amp; LLM Applications</strong> at ITI and NVIDIA.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-light" id="languages">
+  <div class="section-header fade-up">
+    <div class="eyebrow">Communication</div>
+    <h2 class="s-title">Lan<em>guages</em></h2>
+  </div>
+  <div class="lang-grid">
+    <div class="lang-card fade-up">
+      <span class="lang-flag">🇪🇬</span>
+      <div class="lang-name">Arabic</div>
+      <span class="lang-level">Native</span>
+    </div>
+    <div class="lang-card fade-up" style="transition-delay:.1s">
+      <span class="lang-flag">🇬🇧</span>
+      <div class="lang-name">English</div>
+      <span class="lang-level">Professional</span>
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section-dark" id="contact">
+  <div class="contact-inner">
+    <div class="fade-left">
+      <div class="eyebrow">Get in Touch</div>
+      <h2 class="s-title contact-title">Let's build<br><em>together</em></h2>
+      <p class="contact-desc">Ready to build your next project? Let's connect!</p>
+    
+      <div class="contact-details">
+        <div>
+          <div class="detail-lbl">Email</div>
+          <div class="detail-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="234e42514a424e464f5442504a455a13171763444e424a4f0d404c4e">mariamelwasify044@gmail.com</a></div>
+        </div>
+        <div>
+          <div class="detail-lbl">Phone / WhatsApp</div>
+          <div class="detail-val">+20 01023553452</div>
+        </div>
+        <div>
+          <div class="detail-lbl">GitHub</div>
+          <div class="detail-val">github.com/mariamelwasify</div>
+        </div>
+        <div>
+          <div class="detail-lbl">LinkedIn</div>
+          <div class="detail-val">linkedin.com/in/mariam-elwasify-8a0533370</div>
+        </div>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/mariam-elwasify-8a0533370" target="_blank" class="soc"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/mariamelwasify" target="_blank" class="soc"><i class="fa-brands fa-github"></i></a>
+        <a href="https://wa.me/201023553452" target="_blank" class="soc"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  
+    <form class="contact-form fade-right" style="transition-delay:.15s" onsubmit="return false">
+      <div class="form-row-2">
+        <div class="field">
+          <label>First Name</label>
+          <input type="text" placeholder="Your first name">
+        </div>
+        <div class="field">
+          <label>Last Name</label>
+          <input type="text" placeholder="Your last name">
+        </div>
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <div class="field">
+        <label>Mobile</label>
+        <input type="tel" placeholder="+20 1XX XXX XXXX">
+      </div>
+      <div class="field">
+        <label>Message</label>
+        <textarea placeholder="Tell me about your project…"></textarea>
+      </div>
+      <button class="btn-send" type="submit">
+        Send message
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+    </form>
+      
+    
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-copy">© 2026 Mariam Elwasify — Made with <span>♥</span> in Cairo</div>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/mariam-elwasify-8a0533370" target="_blank">LinkedIn</a>
+    <a href="https://github.com/mariamelwasify" target="_blank">GitHub</a>
+    <a href="https://wa.me/201023553452" target="_blank">WhatsApp</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
